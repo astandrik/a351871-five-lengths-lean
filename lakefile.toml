@@ -1,0 +1,17 @@
+name = "a351871_five_lengths"
+version = "4.0.0"
+defaultTargets = ["FiveLengths"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+warningAsError = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "FiveLengths"
+roots = ["RayBase","RayOrbit","RayLengths","RaySplit","RayPaper","RayRigidity","RaySeed","RayLocal","RayCRT","RayRealize","RayTest","Audit"]
