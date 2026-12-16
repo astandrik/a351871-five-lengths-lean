@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: >-
+  Please cite the software and specify the commit you used.
+  For the related preprint, see papers.bib.
+title: "Five unit-GCD run lengths on a fixed ray in A351871"
+type: software
+authors:
+  - family-names: Standrik
+    given-names: Anton
+    orcid: "https://orcid.org/0009-0004-3091-4951"
+repository-code: "https://github.com/astandrik/a351871-five-lengths-lean"
+abstract: >-
+  Lean 4 proofs and a decision procedure for five unit-GCD run lengths on a fixed ray in the A351871 recurrence.
+keywords:
+  - Lean 4
+  - number theory
+  - A351871
+references:
+  - type: unpublished
+    title: "When Do Five Unit-GCD Run Lengths Occur on a Fixed Ray in the A351871 Recurrence?"
+    authors:
+      - family-names: Standrik
+        given-names: Anton
+        orcid: "https://orcid.org/0009-0004-3091-4951"
+    year: 2026
+    doi: "10.83249/m119-6d24"
+    url: "https://www.alphaxiv.org/abs/2612.a351871-five-lengths-lean"
